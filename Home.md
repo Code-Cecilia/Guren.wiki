@@ -27,6 +27,3 @@ Multi Purpose discord bot with the intention to provide the user highly-customiz
 
 * [Documentation for Guren](http://144.172.83.148:8080/Guren/)
 * [How to report bugs/Our bot's tos](http://144.172.83.148:8080/TOS/using-vue.html)
-
-
-Copyright 2019-2020 | Uploading Team
